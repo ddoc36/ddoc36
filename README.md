@@ -1,5 +1,5 @@
-<h1 align="center" Hi, I'm Davide 👋</h1>
-<h3 align="center">💻 MAKING THINGS 💻</h3>
+<h1 align="center"> Hi, I am Davide! 👋</h1>
+<h3 align="center">💻 Making ideas come to life 💻</h3>
  
 <p align="center"><i>"Cybersecurity enthusiast and student, eager to create new projects."</i></p>
  
@@ -14,7 +14,9 @@
 ## 🧑‍💻 About Me
  
 Hello World! I'm Davide, a cybersecurity student who likes learning by building.
+I am always in a mood for creating things and put a direction in my ideas.
 I work on security awareness and privacy tools, from a phishing-spotting game to an offline password manager with MFA.
+
  
 ---
  
