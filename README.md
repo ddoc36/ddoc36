@@ -1,4 +1,4 @@
-<h1 align="center"> Hi, I am Davide! 👋</h1>
+<h1 align="center"> Hi, I am Davide!</h1>
 <h3 align="center">💻 Making ideas come to life 💻</h3>
  
 <p align="center"><i>"Cybersecurity enthusiast and student, eager to create new projects."</i></p>
